@@ -1,5 +1,7 @@
 {
   "projects": {
     "default": "gym-logger-rahman-95"
-  }
+  },
+  "targets": {},
+  "etags": {}
 }
